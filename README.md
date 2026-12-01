@@ -19,7 +19,7 @@ NetBeans
 
 Git y GitHub
 
-Estructuras de datos
+# Estructuras de datos
 
 Listas circulares
 
